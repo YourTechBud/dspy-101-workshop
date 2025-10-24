@@ -1,0 +1,7 @@
+baml_client
+scripts
+__pycache__
+.venv
+.env
+.ruff_cache
+.logfire
